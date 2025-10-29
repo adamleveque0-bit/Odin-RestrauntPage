@@ -1,0 +1,1 @@
+Entry point into using npm and javascript to create a webpage
