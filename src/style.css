@@ -1,4 +1,57 @@
 /* styles.css */
 body {
-  background-color: rebeccapurple;
+  background-color: cadetblue;
+}
+
+Header{
+    height: 20vh;
+    width: 100%;
+}
+Header nav{
+    margin: auto;
+    height: 15vh;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+Header nav ul{
+
+}
+Header nav ul button{
+    height: 60px;
+    width: 120px;
+    border: none;
+    background-color: black;
+    border-radius: 20px;
+    color: blanchedalmond;
+    font-size: 24px;
+}
+Header nav ul Button:hover{
+    background-color: grey;
+}
+
+.content-box{
+    margin: auto;
+    height: 70vh;
+    width: 60%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.content{
+    height: 10vh;
+    width: 20vw;
+    margin: auto;
+    border: 10px solid grey;
+}
+.Menu{
+    display: none;
+}
+.home{
+    padding: 0;
+}
+.Contact{
+    display: none;
 }
