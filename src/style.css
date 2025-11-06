@@ -52,6 +52,12 @@ Header nav ul Button:hover{
 .home{
     padding: 0;
 }
+p{
+    color: white;
+}
+h2{
+    color:white;
+}
 .Contact{
     display: none;
 }
